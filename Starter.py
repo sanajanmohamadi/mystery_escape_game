@@ -14,6 +14,7 @@ def show_hint():
     print("========== HINT ==========")
     print("Maybe you should look under the table.")
     print("You might find something useful there!")
+    print("Try using it on the door.")
     print("==========================")
     print()
 
