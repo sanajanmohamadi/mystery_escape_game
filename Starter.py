@@ -1,3 +1,4 @@
+
 def show_intro():
     print("==============================")
     print("     MYSTERY ESCAPE GAME")
@@ -5,6 +6,16 @@ def show_intro():
     print()
     print("You wake up in a locked room.")
     print("You need to find a way to escape.")
+    print()
+
+
+def show_hint():
+    print()
+    print("========== HINT ==========")
+    print("Maybe you should look under the table.")
+    print("You might find something useful there!")
+    print("Try using it on the door.")
+    print("==========================")
     print()
 
 
@@ -17,8 +28,9 @@ def play_room():
         print("1. Check the door")
         print("2. Look under the table")
         print("3. Look at the window")
+        print("4. Get a hint")
 
-        choice = input("Choose 1, 2, or 3: ")
+        choice = input("Choose 1, 2, 3, or 4: ")
 
         if choice == "1":
             if has_key:
@@ -44,6 +56,9 @@ def play_room():
             print()
             print("The window is too high to reach.")
 
+        elif choice == "4":
+            show_hint()
+
         else:
             print()
             print("Game over!")
@@ -56,4 +71,3 @@ def main():
 
 
 main()
-
