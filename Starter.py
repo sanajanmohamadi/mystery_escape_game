@@ -35,9 +35,9 @@ def play_room():
         if choice == "1":
             if has_key:
                 print()
-                print("You use the key.")
-                print("The door opens!")
-                print("You escaped the room !")
+                print("You unlock the door and step outside.")
+                print("The mystery of the locked room is finally solved. You are free.")
+                print("Congratulations!!!")
                 return
             else:
                 print()
@@ -50,6 +50,7 @@ def play_room():
             else:
                 print()
                 print("You found a small key!")
+                
                 has_key = True
 
         elif choice == "3":
