@@ -50,6 +50,8 @@ def play_room():
             else:
                 print()
                 print("You found a small key!")
+                print("You unlock the door and step outside.")
+                print("The mystery of the locked room is finally solved. You are free.")
                 has_key = True
 
         elif choice == "3":
